@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Quiz App</h1>
+
+    <div class="card" id="quiz-card">
+      <div class="top-row">
+        <div id="progress-wrap">
+          <div id="progress-bar"></div>
+        </div>
+        <div id="q-number">Question 1 / 5</div>
+      </div>
+
+      <div class="question-area">
+        <p id="question">Question text will appear here</p>
+      </div>
+
+      <div class="options" id="options">
+        <!-- Options injected by JS -->
+      </div>
+
+      <div class="controls">
+        <button id="nextBtn" class="btn">Next</button>
+        <button id="cutBtn" class="btn btn-cut" title="Sab clear karne ke liye">✂ Cut</button>
+        <button id="restartBtn" class="btn" style="display:none;">Restart</button>
+      </div>
+
+      <div id="result" class="result" style="display:none;">
+        <p id="scoreText"></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <small>Made By Roushni Singh  For the purpose Practice and learn JavaScript</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
